@@ -1,0 +1,6 @@
+{"name":"retail-life","version":"1.0.0","main":"main.js","description":"Supermarket simulator","author":"Retail Life",
+"scripts":{"start":"electron .","dist":"electron-builder --win dir --x64 && makensis installer.nsi"},
+"devDependencies":{"electron":"^33.0.0","electron-builder":"^25.0.0"},
+"build":{"appId":"com.retaillife.supermarket","productName":"RETAIL LIFE - SUPERMARKET SIMULATOR","files":["main.js","game.html"],
+"win":{"target":"nsis","signAndEditExecutable":false},
+"nsis":{"oneClick":false,"allowToChangeInstallationDirectory":true,"createDesktopShortcut":true,"createStartMenuShortcut":true,"shortcutName":"RETAIL LIFE - SUPERMARKET SIMULATOR","artifactName":"RetailLife-Setup.exe"}}}
